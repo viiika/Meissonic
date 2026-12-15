@@ -80,6 +80,7 @@
 - [Nemotron-Labs-Diffusion-Image: Advancing Masked Discrete Diffusion for High-Resolution Image Synthesis](https://arxiv.org/abs/2606.29814) [NeurIPS 2026]
 - [MaskSense: Confronting the Visual Exploration Trap in Masked Image Generation](https://arxiv.org/abs/2610.17009) [NeurIPS 2026]
 - [🌟][DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator](https://arxiv.org/abs/2612.06298)
+- [Flux Learns to Write](https://arxiv.org/abs/2612.06439)
 
 - More papers are coming soon!
 See [MeissonFlow Research](https://huggingface.co/MeissonFlow) (Organization Card) for more about our vision.
